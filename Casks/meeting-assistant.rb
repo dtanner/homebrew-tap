@@ -1,6 +1,6 @@
 cask "meeting-assistant" do
-  version "0.1.0"
-  sha256 "dfecf705d7678b4bd5c5455666ca79087c89c6eb2a8ccea012c43ad373b0d9fc"
+  version "0.2.0"
+  sha256 "099dfb1704274b675fc3857b03c85cbdef0f725bf08354be141988e0c2c01021"
 
   url "https://github.com/dtanner/meeting-assistant/releases/download/#{version}/meeting-assistant-#{version}.dmg"
   name "Meeting Assistant"
@@ -10,8 +10,8 @@ cask "meeting-assistant" do
   depends_on arch: :arm64
   depends_on macos: :sonoma
 
-  app "meetcap.app"
-  binary "#{appdir}/meetcap.app/Contents/Resources/meet/meet"
+  app "Meeting Assistant.app"
+  binary "#{appdir}/Meeting Assistant.app/Contents/Resources/meet/meet"
 
   zap trash: [
     "~/.config/meeting-assistant",
@@ -21,7 +21,7 @@ cask "meeting-assistant" do
   caveats <<~EOS
     Needs macOS 14.4 or later, and Claude Code installed and logged in.
 
-    Before your first meeting, open meetcap once from Applications so macOS
+    Before your first meeting, open Meeting Assistant once from Applications so macOS
     asks its "downloaded from the Internet" question, then run:
       meet start "test"
     It downloads about 1 GB of speech models and asks for permissions. See:
