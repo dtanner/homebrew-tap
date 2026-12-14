@@ -1,6 +1,6 @@
 cask "meeting-assistant" do
-  version "0.2.3"
-  sha256 "e4d62cd1cd71413cabff25de3d38fecb282274c0d03ef526e4678e6f10b8e61d"
+  version "0.3.0"
+  sha256 "a644473b4b273164743b3386baac9a2343e4309f362fa317970fbf38ac80f1bd"
 
   url "https://github.com/dtanner/meeting-assistant/releases/download/#{version}/meeting-assistant-#{version}.dmg"
   name "Meeting Assistant"
@@ -13,16 +13,19 @@ cask "meeting-assistant" do
   app "Meeting Assistant.app"
   binary "#{appdir}/Meeting Assistant.app/Contents/Resources/meet/meet"
 
+  uninstall quit: "com.dantanner.meetcap.menu"
+
   zap trash: [
     "~/.config/meeting-assistant",
     "~/Library/Preferences/com.dantanner.meetcap.plist",
+    "~/Library/Preferences/com.dantanner.meetcap.menu.plist",
   ]
 
   caveats <<~EOS
     Needs macOS 14.4 or later, and Claude Code installed and logged in.
 
     Before your first meeting:
-      1. Open Meeting Assistant once from Applications (it has no window).
+      1. Open Meeting Assistant once from Applications. It adds a menu bar item with your recent summaries.
       2. Trust the meetings folder: mkdir -p ~/Meetings && cd ~/Meetings && claude
          Accept, then quit.
       3. Run: meet start "setup"
