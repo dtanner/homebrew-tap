@@ -1,6 +1,6 @@
 cask "otto" do
-  version "0.6.0"
-  sha256 "6f65bb64ada4b533613eb0cb137012ec0c197cb16425449dc17852deb20e48b9"
+  version "0.6.1"
+  sha256 "347871678710f3e90bdcfc154b1007007e7a0b2dd24edb876cf09f829768b32a"
 
   url "https://github.com/dtanner/otto/releases/download/#{version}/otto-#{version}.dmg"
   name "Otto"
