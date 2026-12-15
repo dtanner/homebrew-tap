@@ -1,6 +1,6 @@
 cask "meeting-assistant" do
-  version "0.3.0"
-  sha256 "a644473b4b273164743b3386baac9a2343e4309f362fa317970fbf38ac80f1bd"
+  version "0.4.0"
+  sha256 "c7ec4cec6afb9fd83936a434223ef1e3a6f21220b7b1956e0522b4f210e86471"
 
   url "https://github.com/dtanner/meeting-assistant/releases/download/#{version}/meeting-assistant-#{version}.dmg"
   name "Meeting Assistant"
